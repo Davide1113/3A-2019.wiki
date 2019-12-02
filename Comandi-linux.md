@@ -40,4 +40,4 @@ stampa
 ### comando top 
 mostra i processi di esedcuzione 
 ### comando PATH
-apre un file dove ci sono tutti i comandi esterni 
+fa vedere tutte le cartelle dove si trovano tutti i comandi esterni 
