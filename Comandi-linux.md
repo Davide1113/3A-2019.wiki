@@ -39,3 +39,5 @@ stampa
 
 ### comando top 
 mostra i processi di esedcuzione 
+### comando PATH
+apre un file dove ci sono tutti i comandi esterni 
