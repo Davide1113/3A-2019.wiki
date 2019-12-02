@@ -43,3 +43,4 @@ Vari comandi possono collaborare tra di loro tramite il comando Pipe
 **Comandi esterni **: come ad esempio comando Echo 
 my-script.sh: se a questo file do il permesso ''x'' può essere eseguito come un comando  
 chmod+X my-script 
+PATH= 
