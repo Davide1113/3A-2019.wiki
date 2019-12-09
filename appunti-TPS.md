@@ -49,9 +49,12 @@ chmod+X my-script
 Ifconfig serve per visualizzare l’indirizzo del computer ip 
 Internet Protocol
 
+Porta:identifica un programma che gira sul computer a cui si deve collegare 
+
 Per inviare messaggi:
 
 nc -l -p 1234 (server)
+
 nc ip porta  (client)
 
 
