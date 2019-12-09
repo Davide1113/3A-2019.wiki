@@ -45,3 +45,11 @@ my-script.sh: se a questo file do il permesso ''x'' può essere eseguito come un
 chmod+X my-script
  
 **PATH=$PATH"**:/home/utente" aggiungere la cartella home utente al percorso da cercare 
+
+Ifconfig indirizzo del computer ip 
+Internet Protocol
+
+nc -l -p 1234 (server)
+nc ip porta  (client)
+
+
