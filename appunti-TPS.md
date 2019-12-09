@@ -46,8 +46,10 @@ chmod+X my-script
  
 **PATH=$PATH"**:/home/utente" aggiungere la cartella home utente al percorso da cercare 
 
-Ifconfig indirizzo del computer ip 
+Ifconfig serve per visualizzare l’indirizzo del computer ip 
 Internet Protocol
+
+Per inviare messaggi:
 
 nc -l -p 1234 (server)
 nc ip porta  (client)
