@@ -1,12 +1,14 @@
 TPS
 web connessione tra documenti (web pages) interconnessi tra di loro tramite link
+Internet connessione tra computer 
 modello client  (browser navigatore navigare da un documento e l’altro utilizzando i link) e server 
 quando un  utente vuole accedere ad un documento, deve inserire un URL sul browser  
+Browser = brow Barca mare web 
 URL= indirizzo ip del server
 all’interno del server dovrò aggiungere delle informazioni per entrare negli altri “sottositi” 
 index prima pagina che viene visualizzata, normalmente contiene di link.
-Il Server riceve delle richieste per accedere a un documento, trasferimento di un file,
-HTML Hyper Text. Testo dove ci sono i link
+
+HTML http   serve per trasferire dei file di tipo html  dal client al server. Hyper Text. Testo dove ci sono i link
 
 Struttura di base di un file Html 	
 
@@ -22,12 +24,16 @@ body / body  inizio/ fine
 
 
 
-<br> a capo 
-<p> paragrafo 
-<h1> carattere 
+< br > a capo 
+< p > paragrafo 
+< h1 > carattere 
 
 
 
 creare un link 
-<a href="url">link text</a> 
+< a href="url" >link text< /a >
+< ul >   < /ul > colore 
+< img src= “url immagine” > 
+
+
 
