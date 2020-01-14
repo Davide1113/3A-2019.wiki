@@ -27,7 +27,7 @@ body / body  inizio/ fine
 < br > a capo 
 < p > paragrafo 
 < h1 > carattere 
-
+< span > text 1< /span > < span > text 2< /span > aggiungere delle informazioni separate ai 2 testi 
 
 
 creare un link 
