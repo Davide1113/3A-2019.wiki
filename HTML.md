@@ -35,5 +35,7 @@ creare un link
 < ul >   < /ul > colore 
 < img src= “url immagine” > 
 
+inserire immagine 
+< img src="pic_trulli.jpg" alt="Italian Trulli" > 
 
 
